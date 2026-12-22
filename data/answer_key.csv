@@ -1,0 +1,16 @@
+ref,check,root_cause,owner
+R0001,LEI_INVALID,Other counterparty LEI keyed with wrong check digits,Static data
+R0012,UTI_FORMAT,UTI does not start with the generating entity's LEI and has a hyphen,Reporting operations
+R0018,UPI_FORMAT,UPI missing: internal product code sent instead,Static data
+R0022,LATE,New trade reported 3 working days after execution (deadline T+1),Reporting operations
+R0028,DATE_ORDER,Expiration date before effective date,Front Office booking
+R0038,NOTIONAL,Notional reported as zero,Front Office booking
+R0046,CURRENCY,Currency code typo (GPB),Front Office booking
+R0214,DUPLICATE_NEWT,Same new trade submitted twice,Reporting operations
+R0215,NO_NEWT,Modification sent for a UTI that was never reported as new,Reporting operations
+999900THAMESIDEF1031TSM2612170009,AFTER_TERM,1 valuation report(s) still sent after the trade was terminated,Reporting operations
+999900THAMESIDEF2098TSM2612140010|2026-12-15,VALUATION_MISSING,Daily valuation not reported,Valuation / reporting
+999900THAMESIDEF2098TSM2612140010|2026-12-16,VALUATION_MISSING,Daily valuation not reported,Valuation / reporting
+999900THAMESIDEF3068TSM2612170011,UNPAIRED,Dealer has not reported the trade (or used another UTI),Counterparty
+999900THAMESIDEF1031TSM2612160012,MISMATCH_NOTIONAL,Notional differs from the dealer's report by 1m,Front Office / Counterparty
+999900THAMESIDEF2098TSM2612090013,MISMATCH_SIDE,Both sides report the same direction,Front Office / Counterparty

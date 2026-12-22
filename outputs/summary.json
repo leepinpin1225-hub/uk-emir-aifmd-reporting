@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-22",
+  "reports_submitted": 213,
+  "new_trades": 31,
+  "root_causes": 15,
+  "planted": 15,
+  "caught": 15,
+  "false_positives": 0,
+  "cascade_rejections": 41,
+  "reports_rejected_or_at_risk": 56,
+  "on_time_newt": "30/31",
+  "paired": "23/24",
+  "matched": "21/24",
+  "root_causes_by_owner": {
+    "Reporting operations": 5,
+    "Front Office booking": 3,
+    "Static data": 2,
+    "Valuation / reporting": 2,
+    "Front Office / Counterparty": 2,
+    "Counterparty": 1
+  },
+  "aifmd": {
+    "F1": {
+      "gross_leverage_pct": 419,
+      "commitment_leverage_pct": 219
+    },
+    "F2": {
+      "gross_leverage_pct": 385,
+      "commitment_leverage_pct": 255
+    }
+  }
+}

@@ -1,0 +1,14 @@
+fund,position_id,instrument,underlying,exposure_gbp_m,hedge_group,is_cash
+F2,P01,UK equities (long book),FTSE 100 stocks held,210.0,EQ_UK_LONG,0
+F2,P02,"UK equities (short via TRS, different stocks)",FTSE 250 stocks shorted,-150.0,EQ_UK_SHORT,0
+F2,P03,FTSE 100 index future (hedges the long book),FTSE 100 stocks held,-40.0,EQ_UK_LONG,0
+F2,P04,US equities (long book),S&P 500 basket,60.0,EQ_US,0
+F2,P05,GBP/USD forward (hedges US book),USD,-58.0,FX_USD,0
+F2,P06,US equities FX exposure,USD,60.0,FX_USD,0
+F2,P07,Cash at bank (GBP),cash,35.0,CASH,1
+F1,P11,UK gilt futures (long),UK 10y gilt,320.0,RATES_GBP,0
+F1,P12,GBP interest rate swaps (pay fixed),UK 10y gilt,-180.0,RATES_GBP,0
+F1,P13,EUR interest rate swaps (receive fixed),Bund 10y,140.0,RATES_EUR,0
+F1,P14,EUR/GBP forwards,EUR,90.0,FX_EUR,0
+F1,P15,Copper swaps,Copper,25.0,CO_CU,0
+F1,P16,Cash and T-bills (GBP),cash,120.0,CASH,1
